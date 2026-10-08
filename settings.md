@@ -9,16 +9,17 @@ Created on first start. Example:
 ```json
 {
   "enabled": true,
-  "debug": false,
-  "allow_bots": false,
+  "debug": {
+    "enable": false,
+    "allow_bots": false
+  },
   "menu_commands": ["c", "challenges"],
   "command_prefix": "!",
   "gui": {
     "show_on_round_start": true,
     "show_on_progress": true,
     "progress_duration": 5,
-    "tracker_rows": 3,
-    "menu_page_size": 4
+    "tracker_rows": 3
   },
   "notifications": {
     "notify_player_on_challenge_progress": true,
@@ -40,15 +41,14 @@ Created on first start. Example:
 | Setting | Meaning |
 |---------|---------|
 | `enabled` | Turns the whole plugin on or off. |
-| `debug` | Extra log messages (YAML / matching hints). |
-| `allow_bots` | Let bots earn challenges (default `false`). |
+| `debug.enable` | Extra log messages (YAML / matching hints). |
+| `debug.allow_bots` | Ignore `*.isbot` == false rules so bot victims/attackers still count. Default `false`. |
 | `menu_commands` | Chat names that open the challenges menu (default `["c", "challenges"]`). Leading `!` / `/` / `.` optional. Empty list disables chat commands and hides the tracker hint. |
 | `command_prefix` | Chat trigger shown on the tracker before the shortest menu command (default `"!"`). |
 | `gui.show_on_round_start` | Show the tracker during freeze time. |
 | `gui.show_on_progress` | Show the tracker when a visible task advances. |
 | `gui.progress_duration` | Seconds the progress tracker stays up. |
 | `gui.tracker_rows` | Rows on the tracker GUI (clamped 1–5). |
-| `gui.menu_page_size` | Challenges per menu page (clamped 1–4). |
 | `notifications.*` | Chat and sound on progress / complete / rule broken. Empty sound string = no sound. Sound paths play at full volume; soundevent names respect player volume. |
 | `discord.language` | Language for Discord messages. |
 | `discord.webhook_on_challenge_completed` | Webhook URL when a challenge is completed. |
