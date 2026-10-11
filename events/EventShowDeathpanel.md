@@ -13,12 +13,12 @@ Put one of these in your task `type:` field:
 
 ## Rule keys
 
-Unknown keys never match - see [Rules](../rules.md).
+Unknown keys never match - see [Rules](../rules).
 
 | Key | Type |
 |-----|------|
-| [global event data](../rules/GlobalEventData.md) | see page |
-| [player data](../rules/GlobalPlayerData.md) | prefixes `killer_controller`, `victim` |
+| [global event data](../rules/GlobalEventData) | see page |
+| [player data](../rules/GlobalPlayerData) | prefixes `killer_controller`, `victim` |
 | `damage_given` | int |
 | `damage_taken` | int |
 | `hits_given` | int |

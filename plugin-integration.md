@@ -6,7 +6,7 @@ This plugin tracks challenges. It does not grant money, items, or store credits 
 
 On task completion, a blueprint can run a server console command. Any other plugin that exposes a console command can be wired this way - no C# reference to Challenges is required.
 
-Action type: `server.runcommand` (see [Actions](actions.md)).
+Action type: `server.runcommand` (see [Actions](actions)).
 
 - Runs when the task reaches its `amount`.
 - Uses the **first** string in `values`.

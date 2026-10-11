@@ -48,7 +48,7 @@ Full patterns (streaks, resets, rewards) are in `examples/blueprints/`. Or use t
 |-------|---------|
 | id | Snake_case filename without `.yaml`. Must match the entry in `schedules.yaml`. |
 | `title` | Name in the HUD. At least one language is required. Fallback: player language → two-letter code → first language in the map. |
-| `data` | Optional payload for other plugins when the **whole challenge** is solved. See [Plugin integration](plugin-integration.md). |
+| `data` | Optional payload for other plugins when the **whole challenge** is solved. See [Plugin integration](plugin-integration). |
 | `tasks` | Ordered list of tasks. Put the first unlockable task at the top. |
 
 ## Task fields
@@ -57,14 +57,14 @@ Full patterns (streaks, resets, rewards) are in `examples/blueprints/`. Or use t
 |-------|---------|
 | `id` | Unique inside this file. |
 | `title` | Language map. Supports `{count}` and `{total}`. If empty, the challenge title is used. Same language fallback as the challenge title. |
-| `type` | Game event type - see [Events](events.md). |
+| `type` | Game event type - see [Events](events). |
 | `amount` | How many matching events are needed. Values below 1 are treated as 1. |
 | `cooldown` | Minimum seconds between counted events for this task (default `0` = every match can count). |
 | `visible` | Show in HUD and count toward “solved” (default `true`). |
-| `announce_progress` / `announce_completion` | Per-task chat (and Discord completion) switches (default `true`). Global switches are in [Settings](settings.md). |
-| `data` | Optional payload on this task’s progress/completion events. See [Plugin integration](plugin-integration.md). |
-| `rules` | Conditions on the event - see [Rules](rules.md). Every rule must pass (`AND`). |
-| `actions` | Side effects when the task reaches its amount - see [Actions](actions.md). |
+| `announce_progress` / `announce_completion` | Per-task chat (and Discord completion) switches (default `true`). Global switches are in [Settings](settings). |
+| `data` | Optional payload on this task’s progress/completion events. See [Plugin integration](plugin-integration). |
+| `rules` | Conditions on the event - see [Rules](rules). Every rule must pass (`AND`). |
+| `actions` | Side effects when the task reaches its amount - see [Actions](actions). |
 | `requires` | Other task ids in this file that must be finished first. Empty = available immediately. Several ids = all must be done (`AND`). |
 
 ## How tasks unlock
@@ -76,6 +76,6 @@ Full patterns (streaks, resets, rewards) are in `examples/blueprints/`. Or use t
 
 ## Next
 
-- [Rules](rules.md) - when an event counts
-- [Actions](actions.md) - what happens when a task finishes
-- [Events](events.md) - which `type` to use
+- [Rules](rules) - when an event counts
+- [Actions](actions) - what happens when a task finishes
+- [Events](events) - which `type` to use

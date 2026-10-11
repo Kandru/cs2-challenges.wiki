@@ -1,6 +1,6 @@
 # In game
 
-What players see and what the plugin stores. Config knobs that change this behavior are in [Settings](settings.md).
+What players see and what the plugin stores. Config knobs that change this behavior are in [Settings](settings).
 
 ## Tracker
 
@@ -34,7 +34,7 @@ Scoreboard:
 - Sort by solved in this schedule, or by lifetime solved count.
 - Click a name to view that player’s challenges (list title becomes “Challenges of …”).
 
-Challenge and task titles use the player’s language (`!lang`), then the two-letter code, then the **first language** in the YAML map. Schedule titles are not shown in the menu or tracker - see [Schedules](schedules.md).
+Challenge and task titles use the player’s language (`!lang`), then the two-letter code, then the **first language** in the YAML map. Schedule titles are not shown in the menu or tracker - see [Schedules](schedules).
 
 ## Language
 
@@ -46,7 +46,7 @@ The language must be a valid culture name. It is stored in the player file and a
 
 Path: `/addons/counterstrikesharp/configs/plugins/Challenges/players/<steamid>.json`
 
-Progress is keyed by the active schedule’s progress key (see [Schedules](schedules.md)). When that key changes, task progress for the old key is removed from the file. The lifetime solved count is kept.
+Progress is keyed by the active schedule’s progress key (see [Schedules](schedules)). When that key changes, task progress for the old key is removed from the file. The lifetime solved count is kept.
 
 Who can store progress:
 

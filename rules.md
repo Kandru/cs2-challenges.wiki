@@ -17,7 +17,7 @@ rules:
 
 | Field | Meaning |
 |-------|---------|
-| `key` | Value from the event (see that event’s page under [Events](events.md)) or a [global key](#global-keys). |
+| `key` | Value from the event (see that event’s page under [Events](events)) or a [global key](#global-keys). |
 | `operator` | How to compare - see below. |
 | `value` | Always a string in YAML. Match the key’s type (`true` / `false` for bools, numbers for ints/floats). |
 
@@ -38,10 +38,10 @@ rules:
 
 Available on almost every event:
 
-- [Global event data](rules/GlobalEventData.md) - warmup, round, map, hostages
-- [Global player data](rules/GlobalPlayerData.md) - name, team, health, … (use the prefix from the event page, e.g. `attacker`, `victim`, `player`)
+- [Global event data](rules/GlobalEventData) - warmup, round, map, hostages
+- [Global player data](rules/GlobalPlayerData) - name, team, health, … (use the prefix from the event page, e.g. `attacker`, `victim`, `player`)
 
-Team names: [CsTeam](enums/CsTeam.md).
+Team names: [CsTeam](enums/CsTeam).
 
 `global.isduringround` is `true` from round start (including freeze time) until round end, and `false` between rounds. `global.iswarmup` is separate (warmup period from game rules).
 
@@ -53,10 +53,10 @@ Some keys come from short-lived round memory, not from a single CSS field. They 
 
 | Pattern | Challenge type / event | Behavior |
 |---------|------------------------|----------|
-| `player_trade` + `seconds`, `same_weapon`, … | [PlayerTrade](events/PlayerTrade.md) | Mutual kill within a window (either order, including same tick). Default window **5** seconds if no `seconds` rule is set. |
-| `{attacker\|victim\|userid}.grenade` | [EventPlayerDeath](events/EventPlayerDeath.md) | `none` / `holding` / `thrown` / `both` |
+| `player_trade` + `seconds`, `same_weapon`, … | [PlayerTrade](events/PlayerTrade) | Mutual kill within a window (either order, including same tick). Default window **5** seconds if no `seconds` rule is set. |
+| `{attacker\|victim\|userid}.grenade` | [EventPlayerDeath](events/EventPlayerDeath) | `none` / `holding` / `thrown` / `both` |
 | `{prefix}.grenade.holding` / `.thrown` | same | Weapon short name(s); thrown is comma-separated. Thrown names are kept about **8** seconds. |
-| `insmoke`, `smoke.distance`, `smoke.age` | [EventBombDefused](events/EventBombDefused.md) / begin-defuse | Bomb origin inside a **144**-unit smoke sphere. Smokes are kept about **22** seconds. |
+| `insmoke`, `smoke.distance`, `smoke.age` | [EventBombDefused](events/EventBombDefused) / begin-defuse | Bomb origin inside a **144**-unit smoke sphere. Smokes are kept about **22** seconds. |
 | Prefer `player_bomb_defused` over `bomb_defused` | same | Credit only the defuser (the all-player type shares one data bag). |
 
 Examples: `examples/blueprints/traded_kills.yaml`, `grenade_and_die.yaml`, `ninja_defuse.yaml`.

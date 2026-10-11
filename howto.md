@@ -1,6 +1,6 @@
 # How to start
 
-This page takes you from a clean server to a working challenge set. Field tables and HUD details live on the linked pages.
+This page takes you from a vanilla server to a working Challenge plugin.
 
 Config folder (created on first start):
 
@@ -26,22 +26,22 @@ With the server stopped:
 2. Copy the `examples/blueprints/` folder into that same config folder (so you have `…/Challenges/blueprints/*.yaml`).
 3. Open `schedules.yaml` and set `date_start` / `date_end` so **today** falls inside the window. Times are **UTC**.
 
-See [Schedules](schedules.md) for every field.
+See [Schedules](schedules) for every field.
 
 ## 3. Start and check in game
 
 1. Start the server (or change map). Files also reload with the server console command `challenges reload`.
 2. During freeze time (`mp_freezetime` above 0), a tracker appears top-right for players on Terrorist or Counter-Terrorist.
-3. Type `!c` or `!challenges` for the fullscreen menu (defaults; change them in [Settings](settings.md)).
+3. Type `!c` or `!challenges` for the fullscreen menu (defaults; change them in [Settings](settings)).
 
-What the tracker, menu, scoreboard, language, and saved progress do is in [In game](ingame.md).
+What the tracker, menu, scoreboard, language, and saved progress do is in [In game](ingame).
 
 ## Using the builder
 
 The [challenge builder](https://kandru.github.io/cs2-challenges/) writes **one blueprint file**. After you export:
 
 1. Copy the `.yaml` into `…/Challenges/blueprints/`.
-2. Add that filename (without `.yaml`) under `challenges:` in [schedules.yaml](schedules.md).
+2. Add that filename (without `.yaml`) under `challenges:` in [schedules.yaml](schedules).
 3. Change map or run `challenges reload`.
 
 Each `?` in the builder opens the matching wiki page.
@@ -51,19 +51,19 @@ Each `?` in the builder opens the matching wiki page.
 1. Confirm the schedule dates include now (UTC).
 2. Confirm every id under `challenges:` matches a blueprint filename without `.yaml`.
 3. Check the CounterStrikeSharp log for YAML errors.
-4. Set `"development": { "enable": true }` in `Challenges.json` and change map again (see [Settings](settings.md)).
+4. Set `"development": { "enable": true }` in `Challenges.json` and change map again (see [Settings](settings)).
 5. Confirm MultiAddonManager loads workshop item `3814533794`.
 6. Confirm `mp_freezetime` is above 0 if you expect the freeze-time tracker.
 
 ## Rewards
 
-This plugin only tracks progress. To grant money, credits, or items when a task or challenge finishes, use another plugin’s server console command or a C# listener - see [Plugin integration](plugin-integration.md).
+This plugin only tracks progress. To grant money, credits, or items when a task or challenge finishes, use another plugin’s server console command or a C# listener - see [Plugin integration](plugin-integration).
 
 ## Next steps
 
-1. [In game](ingame.md) - tracker, menu, language, saved progress
-2. [Schedules](schedules.md) - when challenges are active
-3. [Blueprints](blueprints.md) - how one challenge file works
-4. [Settings](settings.md) - `Challenges.json`, chat and server commands, Discord
+1. [In game](ingame) - tracker, menu, language, saved progress
+2. [Schedules](schedules) - when challenges are active
+3. [Blueprints](blueprints) - how one challenge file works
+4. [Settings](settings) - `Challenges.json`, chat and server commands, Discord
 
 Stuck after that? Ask in [Discord](https://discord.gg/NtHCk5PWEt). Ready-made files live in `examples/`.

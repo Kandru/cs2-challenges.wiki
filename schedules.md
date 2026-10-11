@@ -40,7 +40,7 @@ Discord’s new-schedule embed expands the title with:
 | `{count}` | Always `0` |
 | `{playerName}` | The word `Player` |
 
-Language fallback for Discord uses `discord.language` from [Settings](settings.md), then the two-letter code, then the first language in the map.
+Language fallback for Discord uses `discord.language` from [Settings](settings), then the two-letter code, then the first language in the map.
 
 ## Progress key
 
@@ -53,4 +53,4 @@ Progress for a schedule is stored under a key built from:
 > [!IMPORTANT]
 > Changing any of those three starts a **new** progress key. Task progress for the old key is removed from the player file. The lifetime solved count is kept.
 
-See [In game](ingame.md) for where player files live.
+See [In game](ingame) for where player files live.

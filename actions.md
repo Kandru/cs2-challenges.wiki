@@ -30,7 +30,7 @@ Same as above, but only if a listed task is already complete. `values`: related 
 
 ### `server.runcommand`
 
-Runs a server console command when the task completes. Placeholders and a full example are in [Plugin integration](plugin-integration.md#server-commands). `values`: one command string.
+Runs a server console command when the task completes. Placeholders and a full example are in [Plugin integration](plugin-integration#server-commands). `values`: one command string.
 
 ## Streak broken (hidden task)
 

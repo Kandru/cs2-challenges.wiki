@@ -13,12 +13,12 @@ Put one of these in your task `type:` field:
 
 ## Rule keys
 
-Unknown keys never match - see [Rules](../rules.md).
+Unknown keys never match - see [Rules](../rules).
 
 | Key | Type |
 |-----|------|
-| [global event data](../rules/GlobalEventData.md) | see page |
-| [player data](../rules/GlobalPlayerData.md) | prefixes `hint_activator_userid`, `userid` |
+| [global event data](../rules/GlobalEventData) | see page |
+| [player data](../rules/GlobalPlayerData) | prefixes `hint_activator_userid`, `userid` |
 | `hint_activator_caption` | string |
 | `hint_allow_nodraw_target` | bool |
 | `hint_binding` | string |

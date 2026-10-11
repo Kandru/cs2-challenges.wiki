@@ -68,7 +68,7 @@ Created on first start. Example:
 | `discord.task_list` | Task-completion body: `full` (challenge name + all-tasks checklist), `short` (only the finished task line), or `none` (no task embeds). Default `full`. Ignored for single-task challenges. |
 | `temp_data.current_schedule_key` | Written by the plugin when the active schedule’s progress key changes. Do not edit by hand. |
 
-Tracker, menu, and language behavior: [In game](ingame.md).
+Tracker, menu, and language behavior: [In game](ingame).
 
 ## Chat commands
 
